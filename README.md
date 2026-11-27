@@ -64,7 +64,7 @@ The [Excel workbook](Project_Progress_KPI_Dashboard.xlsx) includes `Raw_Data`, `
 2. The query `qry_ProjectProgress_Clean` reads `tbl_ProjectProgress` on the `Raw_Data` sheet in this same workbook. In Excel, refresh all data so the query, PivotTables, and charts rebuild.
 3. Open `Project_Progress_KPI_Dashboard_PowerBI.pbix` in Power BI Desktop. If Desktop asks for the workbook, select `Project_Progress_KPI_Dashboard.xlsx` from this folder, then refresh. Use the discipline slicer to filter the report.
 
-[Portfolio overview](https://github.com/23-06109#selected-projects)
+[Portfolio overview](https://github.com/23-06109#portfolio)
 
 ## Work with me
 
